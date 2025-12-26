@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About us</title>
+    <link rel="style" href="style.css">
+    <head>
+        <link rel="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    </head>
+</head>
+<body>
+    <header><center>
+        <p><img src="logo.png" alt="logo" height="500"></p>
+        <nav>
+            <a href="HOME.htl">HOME</a>
+            <a href="ABOUT.html">ABOUT</a>
+            <a href="CONTACT">CONTACT</a>
+        </nav>
+    </header></center>
+    <section>
+        <h1>TRIN’S MAN PHONE ACCESSORIES AND ELECTRONICS is your trusted destination for high-quality phone accessories and electronic products.</h1>
+        <h2>We specialize in providing reliable, stylish, and affordable solutions for all major smartphone brands.</h2>
+        <h3>From phone cases, chargers, earphones, power banks, and screen protectors to essential electronic accessories,</h3>
+        <h4>we carefully select products that combine durability, performance, and modern design. Our goal is to ensure every customer gets value, quality, and satisfaction with every purchase.</h4>
+        <h5>We are committed to excellent customer service, fair pricing, and keeping up with the latest technology trends. Whether you’re upgrading your device,</h5>
+        <h6>protecting your phone, or looking for the perfect accessory, TRIN’S MAN is here to serve you.</h6>
+        <p>TRIN’S MAN is here to serve you.
+
+Quality. Trust. Innovation.</p>
+    </section>
+    <section>
+        <h1>OUR MISSION</h1>
+        <h2>To provide reliable,affordable and high quality phone accessories.</h2></br>
+        <h3>To provide electronics that meet our customer's everyday needs</h3></br>
+    </section>
+    <section>
+        <p>OUR VISION</p>
+        <h1>To become a leading and trusted brand in phone accessories and electronics.</h1>
+    </section>
+    <form class="search-box">
+  <input type="text" id="searchInput" placeholder="Search products..." />
+  <button type="button" onclick="searchProduct()">🔍</button>
+</form>
+.search-box {
+  display: flex;
+  align-items: center;
+  width: 300px;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid #ccc;
+  border-radius: 6px 0 0 6px;
+  outline: none;
+}
+
+.search-box button {
+  padding: 10px 15px;
+  border: none;
+  background: #007bff;
+  color: white;
+  cursor: pointer;
+  border-radius: 0 6px 6px 0;
+}
+
+.search-box button:hover {
+  background: #0056b3;
+}
+<script>
+function searchProduct() {
+  let input = document.getElementById("searchInput").value.toLowerCase();
+  let items = document.querySelectorAll("#products li");
+
+  items.forEach(item => {
+    item.style.display = item.textContent.toLowerCase().includes(input)
+      ? ""
+      : "none";
+  });
+}
+</script>
+
+
+
+    <footer>
+        <i class="fa-solid fa-location-dot"></i>
+        <p>&copy;2026 TRIN’SMAN PHONE ACCESSORIES AND ELECTRONICS|| All rights reserve.</p>
+    </footer>
+    
+</body>
+</html>
